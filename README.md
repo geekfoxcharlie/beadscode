@@ -4,7 +4,7 @@
 
 **让拼豆创作更简单**
 
-[网站](https://beadscode.com) · [功能介绍](#-功能特色) · [使用场景](#-使用场景) · [技术栈](#-技术栈)
+[网站](https://beadscode.com) · [功能介绍](#-功能特色) · [SEO 实施计划](docs/seo-implementation.md) · [使用场景](#-使用场景) · [技术栈](#-技术栈)
 <img src="og-image.png" alt="BeadsCode Banner" width="80%">
 </div>
 
@@ -52,6 +52,17 @@ BeadsCode 是一个专业的**拼豆图纸创作与分享平台**。无论你是
 | **教育培训** | 作为美术教学或创意课程的辅助工具 |
 | **礼品定制** | 制作独一无二的拼豆礼物 |
 | **社交分享** | 展示作品，与拼豆社区互动 |
+
+---
+
+## 🔎 SEO 优化
+
+本仓库当前不包含 BeadsCode 网站源码，网站核心仍处于闭源开发阶段。针对线上站点的 SEO 审计与实施方案已整理为可落地文档：
+
+- [SEO Implementation Plan](docs/seo-implementation.md)
+- [SEO Keyword Map](docs/seo-keyword-map.md)
+- 覆盖高意图中英文关键词、落地页规划、SvelteKit 元数据模板、结构化数据、图纸页 SSR 要求、站点地图与验收清单
+- 重点关键词包括：`拼豆图纸生成器`、`图片转拼豆图纸`、`perler bead pattern maker`、`image to bead pattern`、`fuse bead pattern generator`
 
 ---
 
